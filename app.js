@@ -2,9 +2,9 @@ const productList = document.querySelector("#product-list");
 const cartCount = document.querySelector("#cart-count");
 
 const productImages = {
-  P01: "./mug_photo.png",
-  P02: "./pouch_photo.png",
-  P03: "./note_photo.png",
+  P01: "./images/mug_photo.png",
+  P02: "./images/pouch_photo.png",
+  P03: "./images/note_photo.png",
 };
 
 let cartItems = 0;
