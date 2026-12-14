@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>바람상점</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <h1>바람상점</h1>
+        <button class="cart-button" type="button" aria-label="장바구니">
+          장바구니 <span id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="hero-label">바람상점의 추천 상품</p>
+        <h2>일상을 부드럽게 만드는 굿즈</h2>
+      </section>
+
+      <section aria-labelledby="product-heading">
+        <div class="section-heading">
+          <h2 id="product-heading">인기 상품</h2>
+          <p>총 3개</p>
+        </div>
+        <div id="product-list" class="product-list"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
