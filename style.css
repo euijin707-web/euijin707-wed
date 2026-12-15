@@ -100,10 +100,13 @@ main {
   color: #777;
 }
 
-.product-list {
+.products {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .product-card {
