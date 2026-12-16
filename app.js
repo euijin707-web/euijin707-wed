@@ -3,6 +3,7 @@ import { addItem, removeItem, setQuantity, summarize } from "./cart.js";
 import { loadCart, saveCart } from "./storage.js";
 
 const productList = document.querySelector("#products");
+const productCount = document.querySelector("#count");
 let message = document.querySelector("#message");
 const searchInput = document.querySelector("#search");
 const resetButton = document.querySelector("#reset");
@@ -27,6 +28,7 @@ const productImages = {
 };
 
 function renderProducts(products) {
+  productCount.textContent = `상품 ${products.length}개`;
   productList.replaceChildren();
 
   products.forEach((product) => {
